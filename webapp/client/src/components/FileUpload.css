@@ -1,0 +1,70 @@
+.file-upload-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  text-align: left;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+span {
+  font-size: 14px;
+  color: #555;
+}
+
+button {
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.file-input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.progress {
+  width: 100%;
+  background-color: #f3f3f3;
+  margin-top: 20px;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 30px;
+  background-color: #4CAF50;
+  text-align: center;
+  line-height: 30px;
+  color: white;
+}
+
+.error-message {
+  color: red;
+  margin-top: 20px;
+}
+
+.success-message {
+  color: green;
+  margin-top: 20px;
+}

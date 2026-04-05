@@ -1,0 +1,8 @@
+# YOLOv9 dataset configuration
+# Update 'path' to point to your dataset root directory
+path: ./data
+train: images/train
+val: images/val
+
+# Class names
+names: ['Travessa_bibloco']
